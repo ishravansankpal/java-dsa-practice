@@ -354,8 +354,29 @@ public class Ques19 {
         System.out.println(diff);
 
     }
-    
 }
 ---------------------------------------------------------------------------
 
+//Calculate the percentage of even and odd numbers.
+
+public class Ques20 {
+    public static void main(String[] args) {
+        int[] arr = {1,2,3};
+
+        int even = 0;
+        int total = arr.length;
+
+        for(int i=0;i < arr.length; i++){
+            if(arr[i]%2 == 0){
+                even++;
+            }
+        }
+        float evenPercen = ((float)even/total)*100;
+        float oddPercen = 100 - evenPercen;
+        
+        System.out.println(evenPercen);
+        System.out.println(oddPercen);
+    }
+    
+}
 
