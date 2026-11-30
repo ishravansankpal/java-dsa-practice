@@ -356,7 +356,6 @@ public class Ques19 {
     }
 }
 ---------------------------------------------------------------------------
-
 //Calculate the percentage of even and odd numbers.
 
 public class Ques20 {
@@ -377,6 +376,15 @@ public class Ques20 {
         System.out.println(evenPercen);
         System.out.println(oddPercen);
     }
+}
+-------------------------------------------------------------------------------
+//Search for a given element using linear search.
+
+public class Ques21 {
+    public static void main(String[] args) {
+        int[] nums = {2,3,4,5};
+        System.out.println(nums[2]);
+        
+    }
     
 }
-
