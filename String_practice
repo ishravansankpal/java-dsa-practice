@@ -98,3 +98,22 @@ public class Ques6 {
     }
 }
 ----------------------------------------------------------------------------------------------
+//Count consonants in a String.
+
+public class Ques7 {
+    public static void main(String[] args) {
+        String word = "ABCDEFG";
+        String lowerWord = word.toLowerCase();
+
+        int count = 0;
+
+        for(int i=0; i < lowerWord.length(); i++){
+            char ch = lowerWord.charAt(i);
+            if(ch != 'a' && ch != 'e'&& ch != 'i'&& ch != 'o'&& ch != 'u'){
+                count++;
+            }
+        }
+        System.out.println(count);
+    }
+    
+}
