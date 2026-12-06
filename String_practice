@@ -117,3 +117,22 @@ public class Ques7 {
     }
     
 }
+--------------------------------------------------------------------------------------
+//Count uppercase letters.
+
+public class Ques8 {
+    public static void main(String[] args) {
+        String word = "aABcdEcA";
+        int count = 0;
+
+        for(int i=0; i < word.length(); i++){
+            char ch = word.charAt(i);
+
+            if(Character.isUpperCase(ch)){
+                count++;
+            }
+        }
+        System.out.println(count);
+    }
+    
+}
