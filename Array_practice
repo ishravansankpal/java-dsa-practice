@@ -508,4 +508,22 @@ public class Ques28 {
     
 }
 
+//Find the first element greater than a given number.
+
+public class Ques29 {
+    public static void main(String[] args) {
+        int[] nums = {3,2,1,6,3,7};
+        int target = 1;
+
+        for(int i=0; i < nums.length; i++){
+            if(nums[i] > target){
+                System.out.println(nums[i]);
+                break;
+            }
+        }
+    }
+    
+}
+
+
 
