@@ -526,4 +526,25 @@ public class Ques29 {
 }
 --------------------------------------------------------------------------------
 
+//Find the closest element to a given number.
+
+public class Ques30 {
+    public static void main(String[] args) {
+
+        int[] nums = {3, 4, 1, 2, 9, 6, 13};
+
+        int target = 8;
+
+        int closest = nums[0];
+
+        for (int i = 1; i < nums.length; i++) {
+
+            if (Math.abs(nums[i] - target) < Math.abs(closest - target)) {
+                closest = nums[i];
+            }
+        }
+
+        System.out.println("Closest element: " + closest);
+    }
+}
 
